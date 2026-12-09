@@ -329,6 +329,4 @@ This drives the real app from splash to summary, opens the developer menu, simul
 
 ## 11. AI tools disclosure
 
-This project was developed with the help of **Claude Code** (Anthropic's AI coding assistant, Claude Opus model). It helped plan the architecture (see `docs/PLAN.md`), generate and refactor code, write tests and documentation, and run the analyzer, tests and simulator-driven screenshot capture. I reviewed and directed the output, and I'm responsible for the submitted code.
-
 No API keys, passwords or production credentials are committed. `config/prod.json` and other local secrets are git-ignored.
