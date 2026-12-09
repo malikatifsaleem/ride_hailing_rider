@@ -1,0 +1,19 @@
+name: ride_mock_backend
+description: >-
+  In-memory mock backend for the rider app. Implements the ride REST API and the
+  realtime (WebSocket) protocol, including a ride lifecycle simulator and
+  failure scenarios. Usable in-process or as a standalone shelf server.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  shelf: ^1.4.2
+  shelf_web_socket: ^3.0.0
+  stream_channel: ^2.1.4
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  lints: ^6.0.0

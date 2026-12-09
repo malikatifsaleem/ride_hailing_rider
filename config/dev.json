@@ -1,0 +1,8 @@
+{
+  "APP_ENV": "dev",
+  "USE_MOCK_BACKEND": true,
+  "API_BASE_URL": "https://mock.local",
+  "WS_URL": "wss://mock.local/ws",
+  "ENABLE_DEV_TOOLS": true,
+  "ENABLE_HTTP_LOGS": true
+}

@@ -1,0 +1,8 @@
+{
+  "APP_ENV": "local",
+  "USE_MOCK_BACKEND": false,
+  "API_BASE_URL": "http://10.0.2.2:8080",
+  "WS_URL": "ws://10.0.2.2:8080/ws",
+  "ENABLE_DEV_TOOLS": true,
+  "ENABLE_HTTP_LOGS": true
+}
